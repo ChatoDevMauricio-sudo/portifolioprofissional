@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maurício de Campos — Desenvolvedor Full-Stack</title>
+<meta name="description" content="Portfólio de Maurício de Campos, desenvolvedor full-stack. Projetos em HTML, CSS, JavaScript, PHP, Java e MySQL.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231B1A18'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='54' font-weight='700' fill='%23F6F5F3' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Background layers -->
+<div class="bg-grid" id="bgGrid" aria-hidden="true"></div>
+<div class="bg-noise" aria-hidden="true"></div>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#inicio" class="logo">
+      <span class="logo-bracket">&lt;</span>Maurício<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link" data-nav>início</a>
+      <a href="#sobre" class="nav-link" data-nav>sobre</a>
+      <a href="#trajetoria" class="nav-link" data-nav>trajetória</a>
+      <a href="#projetos" class="nav-link" data-nav>projetos</a>
+      <a href="#radio" class="nav-link" data-nav>rádio</a>
+      <a href="#contato" class="nav-link" data-nav>contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+      <a href="curriculo.pdf" download class="btn btn-ghost btn-sm cv-link">Currículo</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#inicio" data-nav>início</a>
+    <a href="#sobre" data-nav>sobre</a>
+    <a href="#trajetoria" data-nav>trajetória</a>
+    <a href="#projetos" data-nav>projetos</a>
+    <a href="#radio" data-nav>rádio &amp; hobbies</a>
+    <a href="#contato" data-nav>contato</a>
+    <a href="curriculo.pdf" download class="btn btn-primary btn-sm">Baixar currículo</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="inicio" class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy reveal" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>disponível para estágio &amp; trabalho júnior</p>
+        <h1 class="hero-title">
+          Eu escrevo código<br>
+          para <span class="hero-title-accent">problemas reais</span>,<br>
+          não só para telas.
+        </h1>
+        <p class="hero-sub">
+          Sou o Maurício, tenho 17 anos e estudo desenvolvimento full-stack no Colégio ULBRA São Lucas.
+          Construo interfaces, back-ends e sistemas completos — do banco de dados ao pixel final.
+        </p>
+        <div class="hero-cta">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-outline">Falar comigo</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="4">0</span>
+            <span class="hero-stat-label">projetos em destaque</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="10">0</span>
+            <span class="hero-stat-label">tecnologias no dia a dia</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="2">0</span>
+            <span class="hero-stat-label">anos no técnico de TI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" data-reveal data-reveal-delay="150">
+        <div class="terminal" id="terminal">
+          <div class="terminal-bar">
+            <div class="terminal-dots"><span></span><span></span><span></span></div>
+            <span class="terminal-title">zsh — mauricio@dev</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <p class="term-line"><span class="term-prompt">mauricio@dev</span><span class="term-path">~</span><span class="term-caret">$</span> <span id="typedLine"></span><span class="term-cursor" id="termCursor">▍</span></p>
+            <div id="typedOutput"></div>
+          </div>
+        </div>
+        <div class="floating-card floating-card--1" aria-hidden="true">
+          <span class="floating-card-emoji">🎧</span>
+          <span>Rádio CSL — Vice-presidente</span>
+        </div>
+        <div class="floating-card floating-card--2" aria-hidden="true">
+          <span class="floating-card-emoji">🏆</span>
+          <span>Hackathon São Lucas 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#sobre" class="scroll-cue" aria-label="Rolar para a próxima seção">
+      <span>role para explorar</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section id="sobre" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal" data-reveal>// 01 · sobre mim</p>
+      <h2 class="section-title reveal" data-reveal>Da lógica ao layout, sem pular etapas.</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal" data-reveal>
+          <p>
+            Sou desenvolvedor full-stack apaixonado por transformar problemas do dia a dia em
+            interfaces simples e sistemas funcionais. Estudo HTML, CSS, JavaScript, Java, MySQL,
+            PostgreSQL/Supabase, Prisma e React, e uso ferramentas como Git, VS Code e Claude Code
+            para trabalhar com mais qualidade e velocidade.
+          </p>
+          <p>
+            Gosto de projetos com propósito claro: um consultório que precisa de agendamento, um
+            portal de notícias que precisa de estrutura, uma escola que precisa saber se a sala
+            está livre. Foi assim que nasceram os projetos que você vai ver abaixo — todos
+            desenvolvidos como estudos de caso reais, sozinho ou em equipe.
+          </p>
+          <blockquote class="pull-quote">
+            "A tecnologia move o mundo." <cite>— Steve Jobs</cite>
+          </blockquote>
+        </div>
+
+        <div class="about-code reveal" data-reveal data-reveal-delay="150">
+          <div class="code-window">
+            <div class="terminal-bar">
+              <div class="terminal-dots"><span></span><span></span><span></span></div>
+              <span class="terminal-title">package.json</span>
+            </div>
+            <pre class="code-body"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"nome"</span>: <span class="tok-str">"Maurício de Campos"</span>,
+  <span class="tok-key">"papel"</span>: <span class="tok-str">"Full-Stack Developer (júnior)"</span>,
+  <span class="tok-key">"idade"</span>: <span class="tok-num">17</span>,
+  <span class="tok-key">"local"</span>: <span class="tok-str">"Rio Grande do Sul, BR"</span>,
+  <span class="tok-key">"stack"</span>: <span class="tok-brace">{</span>
+    <span class="tok-key">"core"</span>: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"JavaScript"</span>],
+    <span class="tok-key">"backend"</span>: [<span class="tok-str">"Java"</span>, <span class="tok-str">"PHP"</span>, <span class="tok-str">"Node (básico)"</span>],
+    <span class="tok-key">"dados"</span>: [<span class="tok-str">"MySQL"</span>, <span class="tok-str">"PostgreSQL"</span>, <span class="tok-str">"Supabase"</span>, <span class="tok-str">"Prisma"</span>],
+    <span class="tok-key">"front"</span>: [<span class="tok-str">"React (intermediário)"</span>, <span class="tok-str">"Tailwind"</span>],
+    <span class="tok-key">"outros"</span>: [<span class="tok-str">"TypeScript (básico)"</span>, <span class="tok-str">"GDScript"</span>]
+  <span class="tok-brace">}</span>,
+  <span class="tok-key">"ferramentas"</span>: [<span class="tok-str">"Git"</span>, <span class="tok-str">"GitHub"</span>, <span class="tok-str">"VS Code"</span>, <span class="tok-str">"NetBeans"</span>, <span class="tok-str">"Claude Code"</span>, <span class="tok-str">"Photoshop"</span>, <span class="tok-str">"Illustrator"</span>],
+  <span class="tok-key">"disponivel"</span>: <span class="tok-bool">true</span>
+<span class="tok-brace">}</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="value-grid">
+        <div class="value-card reveal" data-reveal>
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h3>Sempre aprendendo</h3>
+          <p>Gosto de testar tecnologias novas antes de precisar delas — é assim que evito ficar para trás.</p>
+        </div>
+        <div class="value-card reveal" data-reveal data-reveal-delay="100">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3>Resolvo problemas</h3>
+          <p>Prefiro entender a causa antes de sair escrevendo código — e sei trabalhar em equipe quando o problema é grande.</p>
+        </div>
+        <div class="value-card reveal" data-reveal data-reveal-delay="200">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+          </div>
+          <h3>Multidisciplinar</h3>
+          <p>Transito entre código, design gráfico, música e comunicação — e uso isso a meu favor nos projetos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAJETÓRIA ============ -->
+  <section id="trajetoria" class="section section-alt">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal" data-reveal>// 02 · trajetória</p>
+      <h2 class="section-title reveal" data-reveal>git log --graph --oneline</h2>
+      <p class="section-lede reveal" data-reveal>Minha formação e experiência, na ordem em que aconteceram.</p>
+
+      <div class="timeline">
+        <div class="timeline-item reveal" data-reveal>
+          <span class="timeline-hash">a1f9c2e</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">em andamento</span>
+            <h3>Técnico em Tecnologia da Informação</h3>
+            <p>Colégio ULBRA São Lucas — formação técnica com foco em desenvolvimento web, banco de dados e lógica de programação.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal>
+          <span class="timeline-hash">7d3b881</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">em andamento</span>
+            <h3>Ensino Médio</h3>
+            <p>Colégio ULBRA São Lucas.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal>
+          <span class="timeline-hash">4e08f10</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">liderança</span>
+            <h3>Vice-presidente &amp; radialista — Rádio CSL</h3>
+            <p>Atuo na comunicação e gestão da rádio da escola, dividindo o tempo entre o microfone e os bastidores.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal>
+          <span class="timeline-hash">2c77aa4</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">hackathon 2025</span>
+            <h3>Hackathon São Lucas — Projeto MedFlow</h3>
+            <p>Sistema de gestão médica pensado para otimizar processos hospitalares e o atendimento ao paciente.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-reveal>
+          <span class="timeline-hash">918eeb3</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">empreendedorismo</span>
+            <h3>Mini Empresas — Junior Achievement</h3>
+            <p>Programa de empreendedorismo jovem com simulação real de gestão de negócio, do planejamento à execução.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJETOS EM DESTAQUE ============ -->
+  <section id="projetos" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal" data-reveal>// 03 · projetos</p>
+      <h2 class="section-title reveal" data-reveal>Projetos em destaque</h2>
+      <p class="section-lede reveal" data-reveal>Três estudos de caso completos — do banco de dados à interface, sozinho ou em time.</p>
+
+      <div class="projects-list">
+
+        <!-- Projeto 1 — Sorriso Perfeito -->
+        <article class="project-case reveal" data-reveal>
+          <div class="project-case-preview">
+            <div class="mockup mockup--dental">
+              <div class="mockup-chrome"><span></span><span></span><span></span></div>
+              <div class="mockup-screen">
+                <div class="mockup-nav"></div>
+                <div class="mockup-hero">
+                  <div class="mockup-hero-text"></div>
+                  <div class="mockup-hero-text short"></div>
+                  <div class="mockup-badge">🦷</div>
+                </div>
+                <div class="mockup-cards">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-case-body">
+            <span class="project-tag-solo">projeto solo</span>
+            <h3>Sorriso Perfeito</h3>
+            <p class="project-desc">
+              Landing page instalável (PWA) para um consultório odontológico fictício. Preenche
+              endereço automaticamente pelo CEP, mostra o clima em tempo real e funciona offline —
+              tudo isso animado com keyframes próprios e um tema claro/escuro persistente.
+            </p>
+            <ul class="project-highlights">
+              <li>PWA completo: instalável, com Service Worker e fallback offline</li>
+              <li>Integração com as APIs ViaCEP e OpenWeatherMap</li>
+              <li>Contadores animados com easing e barra de progresso via IntersectionObserver</li>
+              <li>Formulário com máscara de telefone e validação em tempo real</li>
+            </ul>
+            <div class="project-stack">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span><span>ViaCEP API</span><span>OpenWeather API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MauricioDev3216/ProjetoDentista" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+                Repositório
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 2 — GGNews -->
+        <article class="project-case project-case--reverse reveal" data-reveal>
+          <div class="project-case-preview">
+            <div class="mockup mockup--games">
+              <div class="mockup-chrome"><span></span><span></span><span></span></div>
+              <div class="mockup-screen mockup-screen--dark">
+                <div class="mockup-nav mockup-nav--dark"></div>
+                <div class="mockup-headline"></div>
+                <div class="mockup-grid-3">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-case-body">
+            <span class="project-tag-team">projeto em dupla</span>
+            <h3>GGNews — Portal de notícias de games</h3>
+            <p class="project-desc">
+              Portal de notícias e e-sports com CRUD completo, sistema de contas e comentários,
+              inspirado em portais como G1 e Globo Esporte. Desenvolvido em dupla com o Davi Foppa,
+              cuidando da lógica em PHP, da modelagem do banco e da interface em Tailwind.
+            </p>
+            <ul class="project-highlights">
+              <li>Autenticação com senha criptografada (Bcrypt) e proteção CSRF</li>
+              <li>CRUD de notícias por categoria (CS2, Valorant, LoL, Esports)</li>
+              <li>Comentários, upload de avatar e tema claro/escuro persistente</li>
+              <li>Banco relacional em MySQL com PDO e prepared statements</li>
+            </ul>
+            <div class="project-stack">
+              <span>PHP 8</span><span>MySQL</span><span>PDO</span><span>Tailwind CSS</span><span>JavaScript</span><span>Bcrypt</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/davi5043/SiteDeGamesFinal" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+                Repositório
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 3 — Sistema de Reservas -->
+        <article class="project-case reveal" data-reveal>
+          <div class="project-case-preview">
+            <div class="mockup mockup--reserva">
+              <div class="mockup-chrome"><span></span><span></span><span></span></div>
+              <div class="mockup-screen">
+                <div class="mockup-sidebar"></div>
+                <div class="mockup-panel">
+                  <div class="mockup-stat-row">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-table">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-case-body">
+            <span class="project-tag-team">projeto em equipe · scrum</span>
+            <h3>Sistema de Reservas e Empréstimos</h3>
+            <p class="project-desc">
+              Plataforma Web + Mobile para reservar recursos da escola — laboratórios, projetores,
+              salas — com os dois lados integrados por API e um único banco de dados. Projeto
+              conduzido com metodologia Scrum, sprints e um cliente real (equipe parceira).
+            </p>
+            <ul class="project-highlights">
+              <li>Web em PHP + MySQL com dashboard administrativo e CRUDs completos</li>
+              <li>App Android (Java) consumindo a mesma API via Retrofit</li>
+              <li>Reserva automática por data e turno, sem aprovação manual</li>
+              <li>Entregue em 5 sprints, com Kanban e critérios de aceite validados pelo cliente</li>
+            </ul>
+            <div class="project-stack">
+              <span>PHP 8</span><span>MySQL</span><span>Android (Java)</span><span>Retrofit</span><span>Scrum</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/gabymello/SistemasReservaFinal" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+                Repositório
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Outros projetos -->
+      <div class="other-projects">
+        <p class="section-eyebrow reveal" data-reveal>// 04 · outros projetos</p>
+        <h3 class="other-projects-title reveal" data-reveal>Mais coisas que eu construí</h3>
+
+        <div class="other-grid">
+          <a href="https://mauriciodev3216.github.io/PlanGastosM/prog.html" target="_blank" rel="noopener" class="other-card reveal" data-reveal>
+            <span class="other-card-tag">novo</span>
+            <h4>Controle de Gastos</h4>
+            <p>Sistema pessoal de controle financeiro — receitas, despesas e planejamento.</p>
+            <span class="other-card-stack">JavaScript · HTML/CSS</span>
+          </a>
+          <a href="https://github.com/MEGA-Garotos-de-Programa" target="_blank" rel="noopener" class="other-card reveal" data-reveal>
+            <span class="other-card-tag other-card-tag--alt">hackathon</span>
+            <h4>MedFlow</h4>
+            <p>Sistema de gestão médica criado no Hackathon São Lucas 2025.</p>
+            <span class="other-card-stack">Saúde · Inovação</span>
+          </a>
+          <a href="https://github.com/PedroSenac123/SafeDose22" target="_blank" rel="noopener" class="other-card reveal" data-reveal>
+            <h4>CRUD SafeDose</h4>
+            <p>Sistema de gerenciamento com operações CRUD, feito em equipe.</p>
+            <span class="other-card-stack">Java · MySQL</span>
+          </a>
+          <a href="https://portalvcensinos.com.br/" target="_blank" rel="noopener" class="other-card reveal" data-reveal>
+            <h4>Portal VC Ensinos</h4>
+            <p>Plataforma de cursos online — código e apostilas de design gráfico.</p>
+            <span class="other-card-stack">Web · Design</span>
+          </a>
+          <a href="https://MauricioDev3216.github.io/ProjetoWeb/" target="_blank" rel="noopener" class="other-card reveal" data-reveal>
+            <h4>Site Pokémon — Eevee</h4>
+            <p>Guia das evoluções do Eevee, projeto escolar do curso técnico.</p>
+            <span class="other-card-stack">HTML · CSS</span>
+          </a>
+          <div class="other-card other-card--static reveal" data-reveal>
+            <h4>Vesta Pee — Dropshipping</h4>
+            <p>Loja de moda masculina via dropshipping, em parceria com Arthur Brito.</p>
+            <span class="other-card-stack">E-commerce</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RÁDIO & HOBBIES ============ -->
+  <section id="radio" class="section section-alt">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal" data-reveal>// 05 · fora do código</p>
+      <h2 class="section-title reveal" data-reveal>O que me mantém curioso</h2>
+
+      <div class="radio-feature reveal" data-reveal>
+        <div class="radio-feature-copy">
+          <span class="radio-badge">🎙️ Rádio CSL</span>
+          <h3>Vice-presidente e radialista</h3>
+          <p>
+            Divido meu tempo entre código e microfone. Na Rádio CSL, cuido da comunicação e ajudo
+            a organizar a operação como vice-presidente — uma escola diferente de trabalho em
+            equipe, prazos e comunicação com público real.
+          </p>
+          <a href="https://radiocsl.db.app.br" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Acessar a rádio</a>
+        </div>
+        <div class="radio-feature-visual" aria-hidden="true">
+          <div class="radio-wave">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hobbies-grid">
+        <div class="hobby-card reveal" data-reveal>
+          <div class="hobby-icon">🤾</div>
+          <h4>Esportes &amp; amizades</h4>
+          <p>Handebol e boas relações com quem está ao redor.</p>
+        </div>
+        <div class="hobby-card reveal" data-reveal data-reveal-delay="80">
+          <div class="hobby-icon">🎵</div>
+          <h4>Música</h4>
+          <p>Trilha sonora obrigatória para programar com foco.</p>
+        </div>
+        <div class="hobby-card reveal" data-reveal data-reveal-delay="160">
+          <div class="hobby-icon">🕹️</div>
+          <h4>Game development</h4>
+          <p>Prototipagem de jogos indie explorando novas engines.</p>
+        </div>
+        <div class="hobby-card reveal" data-reveal data-reveal-delay="240">
+          <div class="hobby-icon">🎚️</div>
+          <h4>Produção musical</h4>
+          <p>Criação e edição de músicas nas horas vagas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section id="contato" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal" data-reveal>// 06 · contato</p>
+      <h2 class="section-title reveal" data-reveal>Vamos conversar?</h2>
+      <p class="section-lede reveal" data-reveal>Estou disponível para estágio, freelas e oportunidades como desenvolvedor júnior.</p>
+
+      <div class="contact-grid">
+        <form action="https://formsubmit.co/mauriciodecamposhihi@gmail.com" method="POST" class="contact-form reveal" data-reveal id="contactForm">
+          <input type="hidden" name="_subject" value="Novo contato pelo portfólio">
+          <input type="hidden" name="_template" value="table">
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+          </div>
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required rows="5" placeholder="Conte um pouco sobre a oportunidade ou o projeto..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span>Enviar mensagem</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+
+        <div class="contact-info reveal" data-reveal data-reveal-delay="150">
+          <a href="mailto:mauriciodecamposhihi@gmail.com" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>mauriciodecamposhihi@gmail.com</p>
+            </div>
+          </a>
+          <a href="https://github.com/MauricioDev3216" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+            </div>
+            <div>
+              <h4>GitHub</h4>
+              <p>github.com/MauricioDev3216</p>
+            </div>
+          </a>
+          <a href="curriculo.pdf" download class="contact-card contact-card--accent">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            </div>
+            <div>
+              <h4>Currículo</h4>
+              <p>Baixar em PDF</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <p class="footer-log">$ echo "obrigado por chegar até aqui" <span class="term-cursor">▍</span></p>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Maurício de Campos.</span>
+      <a href="#inicio" class="back-to-top">voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="fab-top" id="fabTop" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="scripts/script.js"></script>
+</body>
+</html>
